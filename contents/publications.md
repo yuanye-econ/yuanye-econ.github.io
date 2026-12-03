@@ -34,6 +34,7 @@
 - Restructuring Tournaments: Theory and Evidence on the Shift to Double-Elimination (with Jiawei Mo, Xuezhu Shi, and Zenan Wu).
 - Mass Media and Policy Delivery Efficiency: Evidence From China (with Fan Zhang).
 - Bottom-top Reach and Fiscal Transfers in China (with Mai Wang and Ying Kang).
+- The home-grown rise of China's AI research (with Jia Wang, Xinyi Qi, and Jiawei Mo)
 
 
 <div align="right">
