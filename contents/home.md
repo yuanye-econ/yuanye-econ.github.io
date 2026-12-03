@@ -2,7 +2,7 @@ I am an Associate Professor at [School of Economics](https://econ.pku.edu.cn/) a
 
 I received my Ph.D. in Economics from the National University of Singapore in 2017 and my B.S. in Applied Mathematics from the same institution in 2012.  
 
-You can find my <a href="https://yuanye-econ.github.io/static/assets/CV-YuanYe-public.pdf">CV here</a>.
+You can find my <a href="https://yuanye-econ.github.io/static/assets/CV-YuanYe-Public.pdf">CV here</a>.
 
 #### Research interest:
 - Health Economics
