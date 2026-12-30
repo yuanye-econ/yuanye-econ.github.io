@@ -34,7 +34,9 @@
 - Restructuring Tournaments: Theory and Evidence on the Shift to Double-Elimination (with Jiawei Mo, Xuezhu Shi, and Zenan Wu).
 - Mass Media and Policy Delivery Efficiency: Evidence From China (with Fan Zhang).
 - Bottom-top Reach and Fiscal Transfers in China (with Mai Wang and Ying Kang).
-- The home-grown rise of China's AI research (with Jia Wang, Xinyi Qi, and Jiawei Mo)
+- The home-grown rise of China's AI research (with Jia Wang, Xinyi Qi, and Jiawei Mo).
+- Through love, money, and parenting: Intergenerational effects of public education program (with Caineng Chen and Xiaoqi Dong).
+- Chipping away at the glass ceiling: Transmission of gender equality via global supply chain (with Zhe Zhang and Chenbin Mao).
 
 
 <div align="right">
